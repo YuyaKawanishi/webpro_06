@@ -112,3 +112,36 @@ entry --> 削除処理:/chara/delete/:number
 ```
 
 ### システム3
+一覧画面から以下の動作をする．
+- コース名をクリックすることで，そのコースの詳細画面に移動する．
+- 「コースを追加」をクリックすることで，コースを新規登録する画面に移動する．
+
+詳細画面から以下の動作をする．
+- 「このコースを削除」をクリックすることで，表示されているコースのデータを削除する．
+- 「このコースのデータを編集」をクリックすることで，表示されているコースのデータの編集を行う画面に移動する．
+
+処理 | メソッド | リソース名 | 実際の処理のメソッド | 実際の処理のリソース名
+-|-|-|-|-
+一覧表示|get|/course|-|-
+新規登録|get|/course/create|post|/course
+詳細表示|get|/course/:number|-|-
+削除|-|-|get|/course/delete/:number
+編集|get|/course/edit/:number|post|/course/update/:number
+
+```mermaid
+stateDiagram-v2
+一覧(/course) --> entry:/course/:munber
+entry : 詳細表示
+entry --> 一覧(/course)
+entry --> 編集:/course/edit/:number
+entry --> 削除処理:/course/delete/:number
+削除処理 --> 一覧(/course)
+編集 --> 更新処理:/course/update/:number
+編集 --> 一覧(/course)
+更新処理 --> 一覧(/course)
+一覧(/course) --> 新規登録:/course/create
+新規登録 --> 一覧(/course)
+新規登録 --> 新規登録処理:post   /course
+新規登録処理 --> 一覧(/course)
+
+```
