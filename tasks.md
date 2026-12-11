@@ -16,13 +16,13 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
   - [x] ページ遷移の検討 :thinking:
   - [x] ページ構造の決定
   - [x] HTTPメソッドとリソース名の決定
-  - [ ] ページ遷移図の作成 :writing_hand:
-    - [ ] システム1 :writing_hand:
-    - [ ] システム2 :writing_hand:
-    - [ ] システム3 :writing_hand:
+  - [x] HTTPメソッドとリソース名一覧 :writing_hand:
+  - [x] ページ遷移図の作成 :writing_hand:
+    - [x] システム1 :writing_hand:
+    - [x] システム2 :writing_hand:
+    - [x] システム3 :writing_hand:
   - [ ] ドキュメントの構成の検討 :thinking:
   - [ ] 概要 :writing_hand:
-  - [ ] HTTPメソッドとリソース名一覧 :writing_hand:
   - [ ] リソース名ごとの機能の詳細 :writing_hand:
 - [ ] プログラムの作成
   - [ ] システム1「スプラのブキ一覧」
