@@ -77,5 +77,38 @@ entry --> 削除処理:/buki/delete/:number
 ```
 
 ### システム2
+一覧画面から以下の動作をする．
+- キャラクター名をクリックすることで，そのキャラクターの詳細画面に移動する．
+- 「キャラクターを追加」をクリックすることで，キャラクターを新規登録する画面に移動する．
+
+詳細画面から以下の動作をする．
+- 「このキャラクターを削除」をクリックすることで，表示されているキャラクターのデータを削除する．
+- 「このキャラクターのデータを編集」をクリックすることで，表示されているキャラクターのデータの編集を行う画面に移動する．
+
+処理 | メソッド | リソース名 | 実際の処理のメソッド | 実際の処理のリソース名
+-|-|-|-|-
+一覧表示|get|/chara|-|-
+新規登録|get|/chara/create|post|/chara
+詳細表示|get|/chara/:number|-|-
+削除|-|-|get|/chara/delete/:number
+編集|get|/chara/edit/:number|post|/chara/update/:number
+
+```mermaid
+stateDiagram-v2
+一覧(/chara) --> entry:/chara/:munber
+entry : 詳細表示
+entry --> 一覧(/chara)
+entry --> 編集:/chara/edit/:number
+entry --> 削除処理:/chara/delete/:number
+削除処理 --> 一覧(/chara)
+編集 --> 更新処理:/chara/update/:number
+編集 --> 一覧(/chara)
+更新処理 --> 一覧(/chara)
+一覧(/chara) --> 新規登録:/chara/create
+新規登録 --> 一覧(/chara)
+新規登録 --> 新規登録処理:post   /chara
+新規登録処理 --> 一覧(/chara)
+
+```
 
 ### システム3
