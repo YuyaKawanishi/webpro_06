@@ -92,12 +92,30 @@ app.get("/buki", (req, res) => {
   res.render('buki', {data: weapon} );
 });
 
+app.get("/buki/create", (req, res) => {
+  res.redirect('/public/buki_new.html');
+});
+
 app.get("/buki/:number", (req, res) => {
   
   const number = req.params.number;
   const detail = weapon[ number ];
   res.render('buki_detail', {id: number, data: detail} );
 });
+
+app.post("/buki", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const id = weapon.length + 1;
+  const name = req.body.name;
+  const type = req.body.type;
+  const sub = req.body.sub;
+  const special = req.body.special;
+  const rank = req.body.rank;
+  weapon.push( { id: id, name: name, type: type, sub: sub, special: special, rank: rank } );
+  console.log( weapon );
+  res.render('buki', {data: weapon} );
+});
+
 
 
 
