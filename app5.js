@@ -24,6 +24,15 @@ let station2 = [
   { id:7, code:"JE18", name:"蘇我駅", change:"内房線，外房線", passengers:31328, distance:43.0 },
 ];
 
+let weapon = [
+  { id:1, name:"わかばシューター", type:"シューター", sub:"スプラッシュボム", special:"グレートバリア", rank:"1" },
+  { id:2, name:"ホットブラスター", type:"ブラスター", sub:"ロボットボム", special:"グレートバリア", rank:"3" },
+  { id:3, name:"スプラチャージャー", type:"チャージャー", sub:"スプラッシュボム", special:"キューインキ", rank:"2" },
+  { id:4, name:"スプラローラー", type:"ローラー", sub:"カーリングボム", special:"グレートバリア", rank:"2" },
+  { id:5, name:"ドライブワイパー", type:"ワイパー", sub:"トーピード", special:"ウルトラハンコ", rank:"5" },
+  { id:6, name:"トライストリンガー", type:"ストリンガー", sub:"ポイズンミスト", special:"メガホンレーザー5.1ch", rank:"4" },
+];
+
 app.get("/keiyo2", (req, res) => {
   
   res.render('keiyo2', {data: station2} );
@@ -77,6 +86,16 @@ app.post("/keiyo2/update/:number", (req, res) => {
   console.log( station2 );
   res.redirect('/keiyo2' );
 });
+
+app.get("/buki", (req, res) => {
+  
+  res.render('buki', {data: weapon} );
+});
+
+
+
+
+
 
 app.get("/keiyo", (req, res) => {
   
