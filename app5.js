@@ -92,7 +92,12 @@ app.get("/buki", (req, res) => {
   res.render('buki', {data: weapon} );
 });
 
-
+app.get("/buki/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = weapon[ number ];
+  res.render('buki_detail', {id: number, data: detail} );
+});
 
 
 
