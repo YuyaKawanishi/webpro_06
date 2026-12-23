@@ -8,7 +8,7 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
 詳しい書式はこのページのソースコードを参照すること．
 ※絵文字はGithub拡張なので，Github上で確認すること
 
-- [ ] 開発者向けドキュメントの作業
+- [x] 開発者向けドキュメントの作業
   - [x] 対象とするシステムの決定 :thinking:
   - [x] データ構造の決定 :thinking:
   - [x] データ構造 :writing_hand:
@@ -21,9 +21,9 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
     - [x] システム1 :writing_hand:
     - [x] システム2 :writing_hand:
     - [x] システム3 :writing_hand:
-  - [ ] ドキュメントの構成の検討 :thinking:
-  - [ ] 概要 :writing_hand:
-  - [ ] リソース名ごとの機能の詳細 :writing_hand:
+  - [x] ドキュメントの構成の検討 :thinking:
+  - [x] 概要 :writing_hand:
+  - [x] リソース名ごとの機能の詳細 :writing_hand:
 - [ ] プログラムの作成
   - [ ] システム1「スプラのブキ一覧」
   - [ ] システム2「モンストのキャラ一覧」
