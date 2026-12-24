@@ -258,7 +258,23 @@ app.post("/course", (req, res) => {
   res.render('course', {data: mario} );
 });
 
+app.get("/course/edit/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = mario[ number ];
+  res.render('course_edit', {id: number, data: detail} );
+});
 
+app.post("/course/update/:number", (req, res) => {
+
+  mario[req.params.number].name = req.body.name;
+  mario[req.params.number].item = req.body.item;
+  mario[req.params.number].enemy = req.body.enemy;
+  mario[req.params.number].secret = req.body.secret;
+  mario[req.params.number].time = req.body.time;
+  console.log( mario );
+  res.redirect('/course' );
+});
 
 
 
