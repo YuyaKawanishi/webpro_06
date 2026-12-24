@@ -1,0 +1,19 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>モンスターストライクのキャラクター</title>
+</head>
+<body>
+  <h2>モンスターストライクのキャラクターの詳細</h2>
+  <table>
+    <tr><th>キャラクターID</th><th>キャラクター名</th></tr>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.id %></td>
+        <td><a href="/chara/<%= number %>"><%= row.name %></a></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+</body>
+</html>

@@ -33,6 +33,14 @@ let weapon = [
   { id:6, name:"トライストリンガー", type:"ストリンガー", sub:"ポイズンミスト", special:"メガホンレーザー5.1ch", rank:"4" },
 ];
 
+let monstar = [
+  { id:1, name:"マサムネ：約束の焔刃", attribute:"火", type:"砲撃型", ss:"12+12", luck:"シールド", number:"7482"},
+  { id:2, name:"ネオ：レゾナンス・モード", attribute:"水", type:"砲撃型", ss:"6+6", luck:"シールド", number:"8570"},
+  { id:3, name:"ヤクモ：大荒神武装", attribute:"木", type:"スピード型", ss:"12+12", luck:"クリティカル", number:"6737"},
+  { id:4, name:"エル：堕天モード", attribute:"光", type:"スピード型", ss:"12+8", luck:"ガイド", number:"8197"},
+  { id:5, name:"リンネ：降魔霊装之神巫", attribute:"闇", type:"砲撃型", ss:"12+12", luck:"シールド", number:"8929"},
+]
+
 app.get("/keiyo2", (req, res) => {
   
   res.render('keiyo2', {data: station2} );
@@ -87,6 +95,8 @@ app.post("/keiyo2/update/:number", (req, res) => {
   res.redirect('/keiyo2' );
 });
 
+
+
 app.get("/buki", (req, res) => {
   
   res.render('buki', {data: weapon} );
@@ -137,6 +147,13 @@ app.post("/buki/update/:number", (req, res) => {
   weapon[req.params.number].rank = req.body.rank;
   console.log( weapon );
   res.redirect('/buki' );
+});
+
+
+
+app.get("/chara", (req, res) => {
+  
+  res.render('chara', {data: monstar} );
 });
 
 
