@@ -156,6 +156,12 @@ app.get("/chara", (req, res) => {
   res.render('chara', {data: monstar} );
 });
 
+app.get("/chara/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = monstar[ number ];
+  res.render('chara_detail', {id: number, data: detail} );
+});
 
 
 app.get("/keiyo", (req, res) => {
