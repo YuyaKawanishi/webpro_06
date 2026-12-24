@@ -103,6 +103,12 @@ app.get("/buki/:number", (req, res) => {
   res.render('buki_detail', {id: number, data: detail} );
 });
 
+app.get("/buki/delete/:number", (req, res) => {
+
+  weapon.splice( req.params.number, 1 );
+  res.redirect('/buki' );
+});
+
 app.post("/buki", (req, res) => {
   const id = weapon.length + 1;
   const name = req.body.name;
