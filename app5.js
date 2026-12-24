@@ -171,6 +171,16 @@ app.get("/chara/:number", (req, res) => {
   res.render('chara_detail', {id: number, data: detail} );
 });
 
+app.get("/chara/delete1/:number", (req, res) => {
+  res.redirect('/public/chara_delete.html' );
+});
+
+app.get("/chara/delete/:number", (req, res) => {
+
+  monstar.splice( req.params.number, 1 );
+  res.redirect('/chara' );
+});
+
 app.post("/chara", (req, res) => {
   const id = monstar.length + 1;
   const name = req.body.name;
@@ -192,7 +202,7 @@ app.get("/chara/edit/:number", (req, res) => {
 });
 
 app.post("/chara/update/:number", (req, res) => {
-  
+
   monstar[req.params.number].name = req.body.name;
   monstar[req.params.number].attribute = req.body.attribute;
   monstar[req.params.number].type = req.body.type;
