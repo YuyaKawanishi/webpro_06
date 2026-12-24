@@ -104,7 +104,6 @@ app.get("/buki/:number", (req, res) => {
 });
 
 app.post("/buki", (req, res) => {
-  // 本来ならここにDBとのやり取りが入る
   const id = weapon.length + 1;
   const name = req.body.name;
   const type = req.body.type;
@@ -116,7 +115,23 @@ app.post("/buki", (req, res) => {
   res.render('buki', {data: weapon} );
 });
 
+app.get("/buki/edit/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = weapon[ number ];
+  res.render('buki_edit', {id: number, data: detail} );
+});
 
+app.post("/buki/update/:number", (req, res) => {
+ 
+  weapon[req.params.number].name = req.body.name;
+  weapon[req.params.number].type = req.body.type;
+  weapon[req.params.number].sub = req.body.sub;
+  weapon[req.params.number].special = req.body.special;
+  weapon[req.params.number].rank = req.body.rank;
+  console.log( weapon );
+  res.redirect('/buki' );
+});
 
 
 
