@@ -160,12 +160,33 @@ app.get("/chara", (req, res) => {
   res.render('chara', {data: monstar} );
 });
 
+app.get("/chara/create", (req, res) => {
+  res.redirect('/public/chara_new.html');
+});
+
 app.get("/chara/:number", (req, res) => {
   
   const number = req.params.number;
   const detail = monstar[ number ];
   res.render('chara_detail', {id: number, data: detail} );
 });
+
+app.post("/chara", (req, res) => {
+  const id = monstar.length + 1;
+  const name = req.body.name;
+  const attribute = req.body.attribute;
+  const type = req.body.type;
+  const ss = req.body.ss;
+  const luck = req.body.luck;
+  const number = req.body.number;
+  monstar.push( { id: id, name: name, attribute: attribute, type: type, ss: ss, luck: luck, number: number } );
+  console.log( monstar );
+  res.render('chara', {data: monstar} );
+});
+
+
+
+
 
 
 app.get("/keiyo", (req, res) => {
