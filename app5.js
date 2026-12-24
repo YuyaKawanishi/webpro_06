@@ -246,6 +246,16 @@ app.get("/course/:number", (req, res) => {
   res.render('course_detail', {id: number, data: detail} );
 });
 
+app.get("/course/delete1/:number", (req, res) => {
+  res.redirect('/public/course_delete.html' );
+});
+
+app.get("/course/delete/:number", (req, res) => {
+
+  mario.splice( req.params.number, 1 );
+  res.redirect('/course' );
+});
+
 app.post("/course", (req, res) => {
   const id = mario.length + 1;
   const name = req.body.name;
