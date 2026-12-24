@@ -1,0 +1,24 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/chara/update/<%= data.id - 1 %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>ID</td><td><input type="text" name="code" value="<%= data.id %>"></td></tr>
+      <tr><td>キャラクター名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>属性</td><td><input type="text" name="attribute" value="<%= data.attribute %>"></td></tr>
+      <tr><td>戦型</td><td><input type="text" name="type" value="<%= data.type %>"></td></tr>
+      <tr><td>ストライクショット必要ターン数</td><td><input type="text" name="ss" value="<%= data.ss %>"></td></tr>
+      <tr><td>ラックスキル</td><td><input type="text" name="luck" value="<%= data.luck %>"></td></tr>
+      <tr><td>図鑑番号</td><td><input type="text" name="number" value="<%= data.number %>"></td></tr>
+    </table>
+    <input type="submit" values="送信">
+  </form>
+  <a href="/chara">キャラクター一覧に戻る</a>
+</body>
+</html>

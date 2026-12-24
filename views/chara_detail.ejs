@@ -12,10 +12,11 @@
     <tr><td>キャラクター名</td><td><%= data.name %></td></tr>
     <tr><td>属性</td><td><%= data.attribute %></td></tr>
     <tr><td>戦型</td><td><%= data.type %></td></tr>
-    <tr><td>ストライクショット</td><td><%= data.ss %></td></tr>
+    <tr><td>ストライクショット必要ターン数</td><td><%= data.ss %></td></tr>
     <tr><td>ラックスキル</td><td><%= data.luck %></td></tr>
     <tr><td>図鑑番号</td><td><%= data.number %></td></tr>
   </table>
+  <a href="/chara/edit/<%= id %>">このキャラクターのデータを編集</a>
   <a href="/chara">キャラクター一覧に戻る</a>
 </body>
 </html>

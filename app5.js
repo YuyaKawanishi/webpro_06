@@ -184,7 +184,24 @@ app.post("/chara", (req, res) => {
   res.render('chara', {data: monstar} );
 });
 
+app.get("/chara/edit/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = monstar[ number ];
+  res.render('chara_edit', {id: number, data: detail} );
+});
 
+app.post("/chara/update/:number", (req, res) => {
+  
+  monstar[req.params.number].name = req.body.name;
+  monstar[req.params.number].attribute = req.body.attribute;
+  monstar[req.params.number].type = req.body.type;
+  monstar[req.params.number].ss = req.body.ss;
+  monstar[req.params.number].luck = req.body.luck;
+  monstar[req.params.number].number = req.body.number;
+  console.log( monstar );
+  res.redirect('/chara' );
+});
 
 
 
