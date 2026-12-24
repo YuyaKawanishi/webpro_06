@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <form action="/course" method="POST">
+        <input type="text" name="name" required>
+        <label for="name">コース名:</label><br>
+        <input type="text" name="item">
+        <label for="item">出てくるアイテム:</label><br>
+        <input type="text" name="enemy">
+        <label for="enemy">主要な敵:</label><br>
+        <input type="text" name="secret">
+        <label for="secret">隠しゴール:</label><br>
+        <input type="text" name="time">
+        <label for="time">制限時間:</label><br>
+        <input type="submit" values="登録">
+    </form>
+    <a href="/course">コース一覧に戻る</a>
+</body>
+</html>

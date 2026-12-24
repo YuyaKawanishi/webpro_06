@@ -235,6 +235,10 @@ app.get("/course", (req, res) => {
   res.render('course', {data: mario} );
 });
 
+app.get("/course/create", (req, res) => {
+  res.redirect('/public/course_new.html');
+});
+
 app.get("/course/:number", (req, res) => {
   
   const number = req.params.number;
@@ -242,7 +246,17 @@ app.get("/course/:number", (req, res) => {
   res.render('course_detail', {id: number, data: detail} );
 });
 
-
+app.post("/course", (req, res) => {
+  const id = mario.length + 1;
+  const name = req.body.name;
+  const item = req.body.item;
+  const enemy = req.body.enemy;
+  const secret = req.body.secret;
+  const time = req.body.time;
+  mario.push( { id: id, name: name, item: item, enemy: enemy, secret: secret, time: time } );
+  console.log( mario );
+  res.render('course', {data: mario} );
+});
 
 
 
