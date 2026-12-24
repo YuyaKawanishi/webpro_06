@@ -235,6 +235,17 @@ app.get("/course", (req, res) => {
   res.render('course', {data: mario} );
 });
 
+app.get("/course/:number", (req, res) => {
+  
+  const number = req.params.number;
+  const detail = mario[ number ];
+  res.render('course_detail', {id: number, data: detail} );
+});
+
+
+
+
+
 
 
 app.get("/keiyo", (req, res) => {
