@@ -28,13 +28,13 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
   - [x] システム1「スプラのブキ一覧」
   - [x] システム2「モンストのキャラ一覧」
   - [x] システム3「NewマリオUのコース一覧」
-- [ ] 管理者向けドキュメントの構成
+- [x] 管理者向けドキュメントの構成
   - [x] インストールから起動までの手順確認 :computer:
   - [x] インストール方法 :writing_hand:
   - [x] 起動方法 :writing_hand:
-  - [ ] 起動できない場合 :writing_hand:
-  - [ ] 終了方法 :writing_hand:
-  - [ ] 分かっている不具合 :writing_hand:
+  - [x] 起動できない場合 :writing_hand:
+  - [x] 終了方法 :writing_hand:
+  - [x] 分かっている不具合 :writing_hand:
 - [ ] 利用者向けドキュメントの作業
   - [ ] 構成の検討 :thinking:
   - [ ] スクリーンショットの保存と整理 :computer:
