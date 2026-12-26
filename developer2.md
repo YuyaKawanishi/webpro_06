@@ -50,6 +50,7 @@ entry --> 一覧(/chara)
 entry --> 編集:/chara/edit/:number
 entry --> 削除確認:/chara/delete1/:number
 削除確認 --> 削除処理:/chara/delete/:number
+削除確認 --> 一覧(/chara)
 削除処理 --> 一覧(/chara)
 編集 --> 更新処理:/chara/update/:number
 編集 --> 一覧(/chara)

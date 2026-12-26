@@ -50,6 +50,7 @@ entry --> 一覧(/course)
 entry --> 編集:/course/edit/:number
 entry --> 削除確認:/course/delete1/:number
 削除確認 --> 削除処理:/course/delete/:number
+削除確認 --> 一覧(/course)
 削除処理 --> 一覧(/course)
 編集 --> 更新処理:/course/update/:number
 編集 --> 一覧(/course)

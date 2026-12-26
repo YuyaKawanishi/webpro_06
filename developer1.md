@@ -48,6 +48,7 @@ entry --> 一覧(/buki)
 entry --> 編集:/buki/edit/:number
 entry --> 削除確認:/buki/delete1/:number
 削除確認 --> 削除処理:/buki/delete/:number
+削除確認 --> 一覧(/buki)
 削除処理 --> 一覧(/buki)
 編集 --> 更新処理:/buki/update/:number
 編集 --> 一覧(/buki)
