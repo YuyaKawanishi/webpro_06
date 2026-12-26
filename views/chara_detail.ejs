@@ -17,7 +17,7 @@
     <tr><td>図鑑番号</td><td><%= data.number %></td></tr>
   </table>
   <a href="/chara/edit/<%= id %>">このキャラクターのデータを編集</a>
-  <a href="/chara/delete1/<%= id %>" >このキャラクターのデータを削除</a>
+    <a href="/chara/delete/<%= id %>" onclick="return confirm('本当に削除しますか？')">このキャラクターのデータを削除</a>
   <a href="/chara">キャラクター一覧に戻る</a>
 </body>
 </html>

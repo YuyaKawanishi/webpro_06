@@ -16,7 +16,7 @@
     <tr><td>制限時間</td><td><%= data.time %></td></tr>
   </table>
   <a href="/course/edit/<%= id %>">このコースのデータを編集</a>
-  <a href="/course/delete1/<%= id %>" >このコースのデータを削除</a>
+    <a href="/course/delete/<%= id %>" onclick="return confirm('本当に削除しますか？')">このコースのデータを削除</a>
   <a href="/course">コース一覧に戻る</a>
 </body>
 </html>
