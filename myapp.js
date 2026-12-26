@@ -7,30 +7,30 @@ app.use("/public", express.static(__dirname + "/public"));
 app.use(express.urlencoded({ extended: true }));
 
 let weapon = [
-  { id:0, name:"わかばシューター", type:"シューター", sub:"スプラッシュボム", special:"グレートバリア", rank:1 },
-  { id:1, name:"ホットブラスター", type:"ブラスター", sub:"ロボットボム", special:"グレートバリア", rank:3 },
-  { id:2, name:"スプラチャージャー", type:"チャージャー", sub:"スプラッシュボム", special:"キューインキ", rank:2 },
-  { id:3, name:"スプラローラー", type:"ローラー", sub:"カーリングボム", special:"グレートバリア", rank:2 },
-  { id:4, name:"ドライブワイパー", type:"ワイパー", sub:"トーピード", special:"ウルトラハンコ", rank:5 },
-  { id:5, name:"トライストリンガー", type:"ストリンガー", sub:"ポイズンミスト", special:"メガホンレーザー5.1ch", rank:4 },
+  { id:1, name:"わかばシューター", type:"シューター", sub:"スプラッシュボム", special:"グレートバリア", rank:1 },
+  { id:2, name:"ホットブラスター", type:"ブラスター", sub:"ロボットボム", special:"グレートバリア", rank:3 },
+  { id:3, name:"スプラチャージャー", type:"チャージャー", sub:"スプラッシュボム", special:"キューインキ", rank:2 },
+  { id:4, name:"スプラローラー", type:"ローラー", sub:"カーリングボム", special:"グレートバリア", rank:2 },
+  { id:5, name:"ドライブワイパー", type:"ワイパー", sub:"トーピード", special:"ウルトラハンコ", rank:5 },
+  { id:6, name:"トライストリンガー", type:"ストリンガー", sub:"ポイズンミスト", special:"メガホンレーザー5.1ch", rank:4 },
 ];
 
 let monstar = [
-  { id:0, name:"マサムネ：約束の焔刃", attribute:"火", type:"砲撃型", ss:12, luck:"シールド", number:7482},
-  { id:1, name:"ネオ：レゾナンス・モード", attribute:"水", type:"砲撃型", ss:6, luck:"シールド", number:8570},
-  { id:2, name:"ヤクモ：大荒神武装", attribute:"木", type:"スピード型", ss:12, luck:"クリティカル", number:6737},
-  { id:3, name:"エル：堕天モード", attribute:"光", type:"スピード型", ss:12, luck:"ガイド", number:8197},
-  { id:4, name:"リンネ：降魔霊装之神巫", attribute:"闇", type:"砲撃型", ss:12, luck:"シールド", number:8929},
+  { id:1, name:"マサムネ：約束の焔刃", attribute:"火", type:"砲撃型", ss:12, luck:"シールド", number:7482},
+  { id:2, name:"ネオ：レゾナンス・モード", attribute:"水", type:"砲撃型", ss:6, luck:"シールド", number:8570},
+  { id:3, name:"ヤクモ：大荒神武装", attribute:"木", type:"スピード型", ss:12, luck:"クリティカル", number:6737},
+  { id:4, name:"エル：堕天モード", attribute:"光", type:"スピード型", ss:12, luck:"ガイド", number:8197},
+  { id:5, name:"リンネ：降魔霊装之神巫", attribute:"闇", type:"砲撃型", ss:12, luck:"シールド", number:8929},
 ];
 
 let mario = [
-  {id:0, name:"ドングリへいげん-1", item:"スーパーどんぐり", enemy:"クリボー", secret:"なし", time:400},
-  {id:1, name:"デザートさばく-4", item:"ファイアフラワー", enemy:"ガボン", secret:"あり", time:400},
-  {id:2, name:"ミントしょとう-沈没船", item:"アイスフラワー", enemy:"テレサ", secret:"あり", time:500},
-  {id:3, name:"フローズンだいち-3", item:"ファイアフラワー", enemy:"イガクリボー", secret:"なし", time:400},
-  {id:4, name:"ソーダジャングル-砦", item:"スーパーどんぐり", enemy:"カロン", secret:"なし", time:600},
-  {id:5, name:"ロックさんみゃく-1", item:"ヨッシー", enemy:"チョロボン", secret:"なし", time:400},
-  {id:6, name:"マシュマロうんかい-砦", item:"ファイアフラワー", enemy:"テレサ", secret:"あり", time:400},
+  {id:1, name:"ドングリへいげん-1", item:"スーパーどんぐり", enemy:"クリボー", secret:"なし", time:400},
+  {id:2, name:"デザートさばく-4", item:"ファイアフラワー", enemy:"ガボン", secret:"あり", time:400},
+  {id:3, name:"ミントしょとう-沈没船", item:"アイスフラワー", enemy:"テレサ", secret:"あり", time:500},
+  {id:4, name:"フローズンだいち-3", item:"ファイアフラワー", enemy:"イガクリボー", secret:"なし", time:400},
+  {id:5, name:"ソーダジャングル-砦", item:"スーパーどんぐり", enemy:"カロン", secret:"なし", time:600},
+  {id:6, name:"ロックさんみゃく-1", item:"ヨッシー", enemy:"チョロボン", secret:"なし", time:400},
+  {id:7, name:"マシュマロうんかい-砦", item:"ファイアフラワー", enemy:"テレサ", secret:"あり", time:400},
   {id:7, name:"ピーチ城(上層)", item:"アイスフラワー", enemy:"クッパ，クッパJr.", secret:"なし", time:600},
   {id:8, name:"スペシャルスター-9", item:"なし", enemy:"ノコノコ", secret:"なし", time:400},
 ];
