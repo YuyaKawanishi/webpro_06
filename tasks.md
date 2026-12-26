@@ -42,7 +42,7 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
   - [x] 使用できる機能 :writing_hand:
   - [x] 一覧表示 :writing_hand:
   - [x] 詳細表示 :writing_hand:
-  - [ ] データ追加 :writing_hand:
+  - [x] データ追加 :writing_hand:
   - [ ] データ削除 :writing_hand:
   - [ ] データ編集 :writing_hand:
 - [ ] 提出 :tada:
