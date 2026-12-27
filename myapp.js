@@ -31,8 +31,8 @@ let mario = [
   {id:5, name:"ソーダジャングル-砦", item:"スーパーどんぐり", enemy:"カロン", secret:"なし", time:600},
   {id:6, name:"ロックさんみゃく-1", item:"ヨッシー", enemy:"チョロボン", secret:"なし", time:400},
   {id:7, name:"マシュマロうんかい-砦", item:"ファイアフラワー", enemy:"テレサ", secret:"あり", time:400},
-  {id:7, name:"ピーチ城(上層)", item:"アイスフラワー", enemy:"クッパ，クッパJr.", secret:"なし", time:600},
-  {id:8, name:"スペシャルスター-9", item:"なし", enemy:"ノコノコ", secret:"なし", time:400},
+  {id:8, name:"ピーチ城(上層)", item:"アイスフラワー", enemy:"クッパ，クッパJr.", secret:"なし", time:600},
+  {id:9, name:"スペシャルスター-9", item:"なし", enemy:"ノコノコ", secret:"なし", time:400},
 ];
 
 //----------------------スプラトゥーン3のブキ一覧システム----------------------------
